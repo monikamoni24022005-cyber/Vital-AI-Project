@@ -148,4 +148,4 @@ Live Application
 https://vitalai-project-n338.vercel.app/
 
 GitHub Repository
-https://github.com/monikamon124022005-cyber/Vital-AI-Project
+https://github.com/monikamoni24022005-cyber/Vital-AI-Project/
